@@ -1,0 +1,184 @@
+
+/* =====================================
+   ANAS LAWAL PORTFOLIO
+   ABOUT PAGE STYLES
+===================================== */
+
+/* Main About Section */
+.about-section {
+    background-color: var(--light-green);
+    padding: 60px 0;
+}
+
+/* Page Introduction */
+.about-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.about-heading h1 {
+    font-size: 2.8rem;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.about-heading h1 span {
+    color: var(--primary-gold);
+}
+
+.about-heading p {
+    color: var(--grey);
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Personal Introduction */
+.personal-intro {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--green);
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.about-image {
+    flex: 0 0 200px;
+    text-align: center;
+}
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 4px solid var(--primary-gold);
+}
+
+.personal-text h2 {
+    color: var(--dark-green);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.personal-text h3 {
+    color: var(--primary-gold);
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.personal-text p,
+.journey-section p,
+.goals-section p {
+    color: var(--grey);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Professional Journey */
+.journey-section,
+.goals-section {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.journey-section h2,
+.goals-section h2 {
+    color: var(--dark-green);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--primary-gold);
+    padding-left: 15px;
+}
+
+/* Goals and Aspirations */
+.goals-section {
+    border-top: 4px solid var(--primary-gold);
+}
+
+/* Call to Action */
+.about-cta {
+    text-align: center;
+    background-color: var(--dark-green);
+    color: var(--white);
+    padding: 45px 25px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.about-cta h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.about-cta .btn {
+    display: inline-block;
+    background-color: var(--primary-gold);
+    color: var(--dark-green);
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-cta .btn:hover {
+    background-color: var(--light-gold);
+    transform: translateY(-3px);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .about-heading h1 {
+        font-size: 2.2rem;
+    }
+
+    .personal-intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+    .about-image {
+        flex: none;
+    }
+
+    .about-image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .personal-text h2 {
+        font-size: 1.7rem;
+    }
+
+    .journey-section,
+    .goals-section {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-heading h1 {
+        font-size: 1.9rem;
+    }
+
+    .about-cta h2 {
+        font-size: 1.5rem;
+    }
+}

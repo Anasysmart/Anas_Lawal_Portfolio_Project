@@ -1,0 +1,190 @@
+
+/* =====================================
+   ANAS LAWAL PORTFOLIO
+   CONTACT PAGE STYLES
+===================================== */
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--light-green);
+    min-height: 85vh;
+}
+
+/* Contact Heading */
+.contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-heading h1 {
+    font-size: 2.8rem;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.contact-heading h1 span {
+    color: var(--primary-gold);
+}
+
+.contact-heading p {
+    color: var(--grey);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Contact Content Layout */
+.contact-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Contact Information */
+.contact-info {
+    background-color: var(--dark-green);
+    color: var(--white);
+    padding: 35px;
+    border-radius: 10px;
+    border-top: 5px solid var(--primary-gold);
+}
+
+.contact-info h2 {
+    color: var(--primary-gold);
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-bottom: 28px;
+}
+
+.contact-item h3 {
+    color: var(--light-gold);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #e5e7eb;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    color: var(--white);
+    transition: 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: var(--primary-gold);
+}
+
+/* Contact Form */
+.contact-form {
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 10px;
+    border-top: 5px solid var(--primary-gold);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form h2 {
+    color: var(--primary-green);
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+.contact-form label {
+    display: block;
+    color: var(--dark-green);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--black);
+    transition: 0.3s ease;
+}
+
+/* Input Focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary-gold);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+/* Textarea */
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Submit Button */
+.contact-form button {
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading h1 {
+        font-size: 2.2rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px;
+    }
+}
+
+/* SOCIAL MEDIA CONTACT LINKS */
+.social-contact {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.social-contact h2 {
+    color: var(--primary-green);
+    margin-bottom: 10px;
+}
+
+.social-contact p {
+    color: var(--grey);
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    background: var(--dark-green);
+    color: var(--white);
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    border: 2px solid var(--primary-gold);
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--primary-gold);
+    color: var(--dark-green);
+}

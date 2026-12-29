@@ -1,0 +1,187 @@
+
+/* =====================================
+   ANAS LAWAL PORTFOLIO
+   HOMEPAGE STYLES
+===================================== */
+
+/* HERO SECTION */
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(
+        120deg,
+        #ecfdf5,
+        #ffffff
+    );
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 3.2rem;
+    line-height: 1.2;
+    color: #022c22;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #d4af37;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #064e3b;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    color: #6b7280;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* PROFILE IMAGE */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #d4af37;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* SERVICES SECTION */
+.services {
+    background-color: #ffffff;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #ecfdf5;
+    padding: 30px 20px;
+    border-bottom: 4px solid #d4af37;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    color: #064e3b;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+/* CALL TO ACTION */
+.cta {
+    background-color: #064e3b;
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    color: #d4af37;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+    color: #e5e7eb;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+    .hero-content {
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-image img {
+        width: 280px;
+        height: 280px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+@media (max-width: 500px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .cta h2 {
+        font-size: 1.6rem;
+    }
+}
